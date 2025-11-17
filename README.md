@@ -4,15 +4,6 @@ Projeto de Login para teste, utilizando **NestJs**, **Vite**, **React**, **TypeS
 
 ---
 
-## 🚀 Tecnologias Utilizadas
-- https://vitejs.dev/ - Build rápido para projetos front-end
-- https://react.dev/ - Biblioteca para interfaces
-- https://www.typescriptlang.org/ - Tipagem estática
-- https://tailwindcss.com/ - Estilização utilitária
-- https://mui.com/ - Componentes prontos e acessíveis
-
----
-
 ## 📂 Estrutura do Projeto
 ```
 LOGIN-TEST/
